@@ -1,0 +1,17 @@
+E11: 374 crossing variables, switch rank 242; distributed CNF matched
+Q14: 709 crossing variables, switch rank 454; distributed CNF matched
+family,E11 conditions,E11 clauses,E11 variables,Q14 conditions,Q14 clauses,Q14 variables
+switch equations,374,3948,616,709,7810,1163
+K7 subdivision,1,11519,7679,1,29183,19455
+clique layers,2,2,0,3,3,0
+middle clique plus cap,1,1631,1087,0,0,0
+prisms,1,11519,7679,2,23038,15358
+K5 parity in K7,21,1734,423,21,2358,579
+K6 subsets of K7,7,28121,18745,7,66425,44281
+disjoint short cycles,1942,25806,0,2610,34536,0
+symmetry,1,1,0,1,1,0
+end clique and star,6,26490,17658,10,44150,29430
+total ceiling,1,7850,5233,1,14843,9895
+end K4 deletion,0,0,0,2,58366,38910
+end budgets,0,0,0,6,6328,4216
+total,2357,118621,59120,3373,287041,163287

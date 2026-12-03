@@ -1,0 +1,4 @@
+K5 at most 0: UNSAT
+K5 at most 1: SAT (fixed geometric vector also SAT)
+K6 at most 2: UNSAT
+K6 at most 3: SAT (fixed geometric vector also SAT)

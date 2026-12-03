@@ -1,0 +1,1 @@
+E planarization: 24 vertices, 57 edges, 35 faces; 12 alternating crossings.

@@ -1,0 +1,5 @@
+PySAT 1.9.dev25 CPython 3.12.16
+E11 input SHA-256 ff87fd08ac3813a8d942328806b47bdee49a7df8f15f8f7de96bd20ac3b93e1e
+E11 UNSAT wall=70.789s cpu=70.658s {'restarts': 10564, 'conflicts': 351833, 'decisions': 684507, 'propagations': 387429049}
+Q14 input SHA-256 7a073770e368228a79d70d5bdb3da90f12b7e95fe3479d5452e6ed9e37db1f5a
+Q14 UNSAT wall=57.982s cpu=57.870s {'restarts': 5430, 'conflicts': 186845, 'decisions': 363822, 'propagations': 406870283}
