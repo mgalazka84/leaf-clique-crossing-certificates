@@ -15,6 +15,8 @@ python3 verify.py
 python3 check_end_drawing.py
 ```
 
+**Windows.** Use WSL to run both steps: regenerating the DIMACS files with the published SHA-256 digests requires LF line endings, and checking the binary proof traces requires a POSIX build of the bundled DRAT-trim.
+
 To regenerate the DIMACS inputs from the mathematical descriptions, use CPython 3.12.16 and the pinned dependencies. `generate.py` constructs clauses without calling a SAT solver and checks the regenerated file hashes. The separate DRAT check can always use the supplied DIMACS files, including on machines with different Python or PySAT versions.
 
 ```sh
